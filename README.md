@@ -2,7 +2,7 @@
 
 A small, interactive Christmas invitation I made for my girlfriend: a day date in Tagaytay, wrapped up like a digital present.
 
-**Live page:** https://yourusername.github.io/christmas-date/
+**Live page:** https://christmas-for-you-0524.netlify.app/
 
 ## What's inside
 
